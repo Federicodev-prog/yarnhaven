@@ -89,6 +89,39 @@
       "description_it": "Una borsetta lavorata a mano nei toni caldi del beige e dell’écru, con chiusura decorativa in legno e tracolla a catena dorata. Delicata e versatile, per accompagnarti con eleganza.",
       "title_en": "Sand-Coloured Handbag",
       "description_en": "A handmade handbag in warm beige and ecru tones, with a decorative wooden button and a gold-tone chain strap. Delicate and versatile, with an elegant finish."
+    },
+    {
+      "image": "/uploads/borsa-ecru-manici-legno.jpeg",
+      "detail_image": "/uploads/borsa-ecru-dettaglio.jpeg",
+      "category": "borse",
+      "title_it": "Borsa écru con manici effetto legno",
+      "description_it": "Borsa capiente intrecciata a mano nei toni écru e tortora, con manici rigidi color legno e bottone decorativo.",
+      "title_en": "Ecru Tote with Wooden-Effect Handles",
+      "description_en": "A roomy handwoven tote in ecru and taupe, finished with rigid wood-effect handles and a decorative button."
+    },
+    {
+      "image": "/uploads/ghirlanda-gingerbread.jpeg",
+      "category": "casa",
+      "title_it": "Ghirlanda natalizia pan di zenzero",
+      "description_it": "Una ghirlanda natalizia vivace, decorata con dolcetti, bastoncini di zucchero e un grande fiocco rosso.",
+      "title_en": "Gingerbread Christmas Wreath",
+      "description_en": "A cheerful Christmas wreath decorated with gingerbread treats, candy canes and a bold red bow."
+    },
+    {
+      "image": "/uploads/ghirlanda-arance-cannella.jpeg",
+      "category": "casa",
+      "title_it": "Ghirlanda di Natale con arance e cannella",
+      "description_it": "Una ghirlanda accogliente con agrumi essiccati, bacche e un morbido fiocco rosso, ispirata ai profumi delle feste.",
+      "title_en": "Christmas Wreath with Orange and Cinnamon",
+      "description_en": "A cosy wreath with dried citrus, berries and a soft red bow, inspired by the scents of the festive season."
+    },
+    {
+      "image": "/uploads/ghirlanda-naturale-agrumi-bacche.jpeg",
+      "category": "casa",
+      "title_it": "Ghirlanda naturale con agrumi e bacche",
+      "description_it": "Una ghirlanda decorativa dai toni naturali, con agrumi essiccati, bacche rosse e bianche e un fiocco verde.",
+      "title_en": "Natural Wreath with Citrus and Berries",
+      "description_en": "A natural-toned decorative wreath with dried citrus, red and white berries, and a green bow."
     }
   ]
 }
